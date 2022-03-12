@@ -13,3 +13,5 @@ Other components may be added as needed.
 
 # Applications
 This project is intended to help users figure out what groceries they are running low on by displaying all the information in just one place, on one screen. The end goal would be to build an app that the weight sensors can communicate with so that users can access their grocery information anywhere and can use the app as a virtual grocery list by being able to check the weight levels in their homes for all of their groceries.
+
+One other application of this project is that it can also be utilized to help users follow a specific recipe and cook food by weighing out specific amounts of each food and implementing a voice module that would give the user feedback to slow down and stop when pouring out each ingredient.
