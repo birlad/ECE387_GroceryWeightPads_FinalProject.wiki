@@ -9,7 +9,7 @@ Our backup plan is to use a Wi-Fi chip to connect to a smartphone if the wireles
 # Components
 The Arduino Uno R3 (ATmega328P microcontroller) will be utilized to build this project, along with the following components:
 * HX711 Load Cells and Amplifiers
-* OLED Screen
+* SSD1306 OLED Screen
 * Buzzer
 
 Other components may be added as needed.
