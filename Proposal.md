@@ -10,7 +10,7 @@ Our backup plan is to use a Wi-Fi chip to connect to a smartphone if the wireles
 The Arduino Uno R3 (ATmega328P microcontroller) will be utilized to build this project, along with the following components:
 * HX711 Load Cells and Amplifiers
 * SSD1306 OLED Screen
-* Wi-fi or bluetooth module
+* HM-11 Bluetooth Chip
 * Buzzer
 
 Other components may be added as needed.
@@ -19,3 +19,12 @@ Other components may be added as needed.
 This project is intended to help users figure out what groceries they are running low on by displaying all the information in just one place, on one screen. The end goal would be to build an app that the weight sensors can communicate with so that users can access their grocery information anywhere and can use the app as a virtual grocery list by being able to check the weight levels in their homes for all of their groceries.
 
 One other application of this project is that it can also be utilized to help users follow a specific recipe and cook food by weighing out specific amounts of each food and implementing a voice module that would give the user feedback to slow down and stop when pouring out each ingredient.
+
+# Allocation of Work
+The work will be divided (roughly) in the following way:
+* Colin Sellers - Interfacing HX711 with Arduino
+* Saad Halail - Writing program code
+* Qin Huai - Hardware and wiring everything up
+* Dhruv Birla - Researching libraries to use, debugging, hardware
+
+# Timeline
