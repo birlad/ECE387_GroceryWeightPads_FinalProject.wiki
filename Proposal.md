@@ -28,3 +28,4 @@ The work will be divided (roughly) in the following way:
 * Dhruv Birla - Researching libraries to use, debugging, hardware
 
 # Timeline
+![image](https://user-images.githubusercontent.com/69487256/159194604-4b568394-8e50-4361-a03a-365db4228795.png)
