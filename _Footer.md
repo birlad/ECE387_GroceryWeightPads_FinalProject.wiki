@@ -32,8 +32,23 @@ In Amzon, one arduino uno needs 23.97 dollars.
 
 # Bluetooth
 
+In amazon, bluetooth worth 10.99 dollars for each.
+
 ![](https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/51QxYbbXhSL._AC_SX679_.jpg)
 
 # Others
+**CardBoard**
+
+![](https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/55VJ97_GC01.jfif)
+
+**Wires**
 
 ![](https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/71s8ePxdYaL._AC_SX679_.jpg)
+
+**Tape**
+
+![](https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/61LRt0d5yAL._AC_SX466_.jpg)
+
+**Required weight stuff**
+
+**Scale**
