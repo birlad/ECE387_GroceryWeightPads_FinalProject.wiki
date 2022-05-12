@@ -69,6 +69,8 @@ Fix the stuff.
 
 This is the weight for our code to start measure.
 
+We use glue, and tape as measurement standard.
+
 **Scale**
 
 Test the weight of material and accuration of chip measurement.
