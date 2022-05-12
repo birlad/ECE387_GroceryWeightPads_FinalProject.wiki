@@ -1,11 +1,17 @@
 # Main Material
 The main material we used in the group project is HX711 weight sensor, arduino, Buletooth and 4-pc of load cell.
 
-Other stuffs like wires, ...
+Other stuffs: wires, tubes, cardboard, scale, suit weighted stuff, and 3D print.
 
 Hx711 amplifies and digitally converts the Load cell output, and transport these datas to the arduino uno.
 
-Other stuff like Arduino Uno, which uses to compile and analyze our code and show us what does the load cell and weight sensor measured during the lab.
+Arduino Uno, which uses to compile and analyze our code and show us what does the load cell and weight sensor measured during the lab.
+
+Bluetoot conduct datas from arduino to the phone app.
+
+Load cell sensor the weight.
+
+Others like wires used to connect materials, scale measures if we get the correct weight,  cardboard, 3D print, and tube hold the sensor.
 
 # HX711
 HX711 is a precision 24-bit analogto-digital converter (ADC) designed for weigh scales and industrial control applications to interface directly with a bridge sensor.
@@ -32,6 +38,8 @@ In Amzon, one arduino uno needs 23.97 dollars.
 
 # Bluetooth
 
+The Bluetooth modules can transmit and receives the data wirelessly by using two devices.
+
 In amazon, bluetooth worth 10.99 dollars for each.
 
 ![](https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/51QxYbbXhSL._AC_SX679_.jpg)
@@ -39,16 +47,32 @@ In amazon, bluetooth worth 10.99 dollars for each.
 # Others
 **CardBoard**
 
+Main platform for holding stuffs.
+
 ![](https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/55VJ97_GC01.jfif)
 
 **Wires**
+
+Connect buletooth and HX 711 to arduino.
+
+Connect wires between load cells and HX711
 
 ![](https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/71s8ePxdYaL._AC_SX679_.jpg)
 
 **Tape**
 
+Fix the stuff.
+
 ![](https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/61LRt0d5yAL._AC_SX466_.jpg)
 
 **Required weight stuff**
 
+This is the weight for our code to start measure.
+
 **Scale**
+
+Test the weight of material and accuration of chip measurement.
+
+**3D print**
+
+Fit 4 load cells, and make them easy to hold on the platform.
