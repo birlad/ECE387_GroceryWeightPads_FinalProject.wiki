@@ -1,0 +1,39 @@
+# Main Material
+The main material we used in the group project is HX711 weight sensor, arduino, Buletooth and 4-pc of load cell.
+
+Other stuffs like wires, ...
+
+Hx711 amplifies and digitally converts the Load cell output, and transport these datas to the arduino uno.
+
+Other stuff like Arduino Uno, which uses to compile and analyze our code and show us what does the load cell and weight sensor measured during the lab.
+
+# HX711
+HX711 is a precision 24-bit analogto-digital converter (ADC) designed for weigh scales and industrial control applications to interface directly with a bridge sensor.
+
+In Amazon, we can buy 5 devices with 9.80 dollars.
+
+![](https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/_s_e_sen-13-017-1.jpg)
+
+# 4 Load Cell
+A load cell is a force transducer. 
+
+It converts a force such as tension, compression, pressure, or torque into an electrical signal that can be measured and standardized.
+
+In Amazon, 4-pc load cell always sell with HX711 weight sensor with 7.99 dollars.
+
+![](https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/41JbQfwMRbL._AC_.jpg)
+
+# Arduino Uno
+Arduino Uno is a low-cost, flexible, and easy-to-use programmable open-source microcontroller board that can be integrated into a variety of electronic projects.
+
+In Amzon, one arduino uno needs 23.97 dollars.
+
+![](https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/51VUVsFQjYL.jpg)
+
+# Bluetooth
+
+![](https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/51QxYbbXhSL._AC_SX679_.jpg)
+
+# Others
+
+![](https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/71s8ePxdYaL._AC_SX679_.jpg)
