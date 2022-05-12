@@ -1,4 +1,4 @@
-# Main Material
+# Main Materials
 The main material we used in the group project is HX711 weight sensor, arduino, Buletooth and 4-pc of load cell.
 
 Other stuffs: wires, tubes, cardboard, scale, suit weighted stuff, and 3D print.
