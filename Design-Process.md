@@ -10,6 +10,12 @@ All materials were ordered from Amazon:
 # Sort wires
 
 ![](https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/3a69bc00a619c61485322c3e29e6b4b2346a9f3b.webp)
+### Our design:
+![image](https://user-images.githubusercontent.com/64754419/168374848-733a4356-6a02-41d3-bd1c-6717f62e2b8b.png)
+The weight scale was construced with a load cell in each corner of the board. Each load cell has 3 wires, a black, white and red. The black and white wires are soldered together to connect each corner. The red wires are to be connected to the HX711 amplifier to send changes in resistance to the arduino to determine weight change. E+ and E- load cells are used for standard vcc and ground. The A- and A+ are for determining resistance in the circuit. Each load cell has two strain guages inside which are resistors that change resistance as they are bent. The futher they are stretched out, the 
+*** 
+![image](https://user-images.githubusercontent.com/64754419/168380549-b18ab087-5659-4f32-9a60-3a06d35d9686.png)
+
 
 # Assemble equipment
 
