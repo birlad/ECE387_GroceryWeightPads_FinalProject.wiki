@@ -82,5 +82,3 @@ It could be any kind of scale, we just need to use this to determine if the data
 **3D print**
 
 Fit 4 load cells, and make them easy to hold on the platform.
-
-# Total price
