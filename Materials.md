@@ -76,6 +76,8 @@ This is the weight for our code to start measuring, so this can be anything belo
 
 We use a bag of snake as measurement standards.
 
+![](https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/0513_1.jpg)
+
 **Scale**
 
 Test the weight of material and accuration of chip measurement.
