@@ -11,7 +11,6 @@ The Arduino Uno R3 (ATmega328P microcontroller) will be utilized to build this p
 * HX711 Load Cells and Amplifiers
 * SSD1306 OLED Screen
 * HM-11 Bluetooth Chip
-* Buzzer
 
 Other components may be added as needed.
 
