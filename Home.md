@@ -9,7 +9,7 @@ This is our experiment video for final project.
 
 We measure the weight of a product, and reflect data on the phone app.
 
-
+In the demo, we will use glue, and tape as measurement standards.
 
 [![Watch the video](https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/3a69bc00a619c61485322c3e29e6b4b2346a9f3b.webp)](https://youtu.be/_FVJxnvnfEM)
 
