@@ -75,6 +75,10 @@ We use glue, and tape as measurement standard.
 
 Test the weight of material and accuration of chip measurement.
 
+It could be any kinds of scale, we just need to use this to determine if the data reflect from our code is correct.
+
+![](https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/61tHhQ9a6ML._AC_SX679_.jpg)
+
 **3D print**
 
 Fit 4 load cells, and make them easy to hold on the platform.
