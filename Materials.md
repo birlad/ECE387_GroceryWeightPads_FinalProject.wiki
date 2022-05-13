@@ -83,5 +83,9 @@ It could be any kind of scale, we just need to use this to determine if the data
 
 Fit 4 load cells, and make them easy to hold on the platform.
 
+
+We need to modify the graph of these holders, and then we can use a 3D printer to print this stuff.
+
+
 ![](https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/2065117_50kg-loadcell-bracket-versionf-by-patrick3345.jfif)
 ![](https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/3801417_fixed-50kg-loadcell-by-clausa.png)
