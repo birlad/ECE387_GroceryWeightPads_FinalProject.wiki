@@ -95,9 +95,9 @@ We need to modify the graph of these holders, and then we can use a 3D printer t
 # Total Project Bill
 * This is the schedule for all the pushed items with their prices. 
   - -------------------
-    |Item     |Price  |
-    |4 Senors | 7.99$ |
-    |Bluetooth| 10.99$|
+  - |Item     |Price  |
+  - |4 Senors | 7.99$ |
+  - |Bluetooth| 10.99$|
   - | HX711   | 9.80$ |
   - |Arduino  | 23.97$|
   - |CardBoard| 5.44$ |
