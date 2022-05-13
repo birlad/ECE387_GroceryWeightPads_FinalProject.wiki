@@ -16,6 +16,7 @@ We will test if the code can do the same thing as we describe in Project Descrip
 
 [![Watch the video](https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/0513_1(1).jpg)](https://youtu.be/_FVJxnvnfEM)
 
+
 (Lick the picture to show the demo)
 
 # Project Discription
