@@ -93,3 +93,5 @@ Fit 4 load cells, and make them easy to hold on the platform.
 We need to modify the graph of these holders, and then we can use a 3D printer to print this stuff.
 
 <img src="https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/3801417_fixed-50kg-loadcell-by-clausa.png" width="450" height="450">
+
+# Total Project Bill
