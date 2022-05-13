@@ -30,11 +30,16 @@ Bluetooth tools:
 
 http://www.dsdtech-global.com/2017/11/dsd-tech-bluetooth-config-tool.html
 
-Bluetooth: https://circuitdigest.com/microcontroller-projects/how-to-use-arduino-and-hm-10-ble-module-to-control-led-with-android-app
+Bluetooth: 
 
-Article for HX711 http://robotresearchlab.com/2020/08/28/four-load-cell-with-hx711-programming/
+https://circuitdigest.com/microcontroller-projects/how-to-use-arduino-and-hm-10-ble-module-to-control-led-with-android-app
+
+Article for HX711 
+
+http://robotresearchlab.com/2020/08/28/four-load-cell-with-hx711-programming/
 
 Load cell 
+
 https://www.youtube.com/watch?v=LIuf2egMioA
 
 (good videos in here )
