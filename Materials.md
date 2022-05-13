@@ -18,7 +18,7 @@ Others like wires used to connect materials, scale measures if we get the correc
 
 HX711 is a precision 24-bit analog-to-digital converter (ADC) designed for weight scales and industrial control applications to interface directly with a bridge sensor.
 
-On Amazon, we can buy 5 devices for 9.80 dollars.
+The chip is usally included with the load cells.
 
 <img src="https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/_s_e_sen-13-017-1.jpg" width="700" height="700">
 
@@ -26,9 +26,9 @@ On Amazon, we can buy 5 devices for 9.80 dollars.
 
 A load cell is a force transducer. 
 
-It converts a force such as tension, compression, pressure, or torque into an electrical signal that can be measured and standardized.
+It converts a force such as tension, compression, torque or in this instance, pressure. Into an electrical signal that can be measured and standardized.
 
-On Amazon, 4-pc load cells always sell with a HX711 weight sensor with 7.99 dollars.
+On Amazon, 4-pc load cells comes with a HX711 weight sensor for 7.99$.
 
 ![](https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/41JbQfwMRbL._AC_.jpg)
 
