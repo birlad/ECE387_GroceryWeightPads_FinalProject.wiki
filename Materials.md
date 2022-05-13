@@ -95,3 +95,12 @@ We need to modify the graph of these holders, and then we can use a 3D printer t
 <img src="https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/3801417_fixed-50kg-loadcell-by-clausa.png" width="450" height="450">
 
 # Total Project Bill
+------------------
+|Item       |Price|
+-------------------
+|4 Senors | 7.99$ |
+|Bluetooth| 10.99$|
+| HX711   | 9.80$ |
+|Arduino  | 23.97$|
+|CardBoard| 5.44$ |
+|Total    | 58.19$|
