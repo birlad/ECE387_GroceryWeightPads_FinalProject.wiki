@@ -1,8 +1,6 @@
-# Main Materials
+The essential parts to this project are the 50kg load cells with an HX711 chip, HM-11 Bluetooth module and an Arduino Uno.
 
-The main material we used in the group project is HX711 weight sensor, arduino, Buletooth and 4-pc load cell.
-
-Other stuff: wires, tubes, cardboard, scale, suit weighted stuff, and 3D print.
+Other stuff: Wires, Electrical Tape, Polycarbonate Sheet, Electronic Scale for comparison, suit weighted stuff, and 3D print.
 
 Hx711 amplifies and digitally converts the Load cell output, and transports these datas to the arduino uno.
 
