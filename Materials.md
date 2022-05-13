@@ -22,7 +22,7 @@ On Amazon, we can buy 5 devices for 9.80 dollars.
 
 <img src="https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/_s_e_sen-13-017-1.jpg" width="700" height="700">
 
-# 4 Load Cell
+# 50-kg Load Cells
 
 A load cell is a force transducer. 
 
