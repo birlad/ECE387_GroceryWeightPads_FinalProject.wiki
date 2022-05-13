@@ -1,13 +1,5 @@
-# Order materials
-All materials were ordered from Amazon:
-- 4-50kg load cells with HX711 Chip. 
-- HM-10 Bluetooth Chip.  
-- level weighing surface. 
-- Arduino UNO. 
-- Resistors. 
+# Design Overview 
 
-
-# Wiring
 ### Schematic Diagram: 
 ![](https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/3a69bc00a619c61485322c3e29e6b4b2346a9f3b.webp)
 
@@ -17,7 +9,7 @@ The weight scale is construced with 4, 50kg load cells, one in each corner of th
 *** 
 ![image](https://user-images.githubusercontent.com/64754419/168380549-b18ab087-5659-4f32-9a60-3a06d35d9686.png)
 
-Each load cell has two strain guages inside which are resistors that change resistance as they are bent. When a load is applied to the cell, it stretches out the strain guages and changes the resistance, in turn fluxuating the voltage measured by the HX711 chip. The chip then amplifies that measurement and sends it to the arduino so that it can be processed for acurate weight determination. Placing a heavier item on the load will cause the resistance to either increase or decrease, depending on the orientation of A+- cells. Resulting in an increased fluxuation of the voltage. 
+Each load cell has two strain guages inside which are resistors that change resistance as they are bent. When a load is applied to the cell, it stretches out the strain guages and changes the resistance, in turn fluxuating the voltage measured by the HX711 chip. The chip then amplifies that measurement and sends it to the arduino so that it can be processed for acurate weight determination. The load cell can hold up to 50kg each, so a four, 50kg load cells can handle up to 200kg. According to the specs of these load cells, Their accuracy is +=0.05% from the maximum rated value. At 50kg that would be an error of +-25g. 
 
 ### Our design:
 ![image](https://user-images.githubusercontent.com/64754419/168374848-733a4356-6a02-41d3-bd1c-6717f62e2b8b.png)
