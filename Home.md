@@ -10,3 +10,4 @@ Colin Sellers, Saad Halail, Qin Huai, Dhruv Birla
 
 The app will have buttons to calibrate the weight pad, set the weight of the food item, and to check current weight. The program will then determine the weight of the item in grams and calculate percentage of depletion overtime.  
 
+# Reference
