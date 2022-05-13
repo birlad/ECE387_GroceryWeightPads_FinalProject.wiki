@@ -17,7 +17,7 @@ The weight scale is construced with a load cell in each corner of the board. Eac
 *** 
 ![image](https://user-images.githubusercontent.com/64754419/168380549-b18ab087-5659-4f32-9a60-3a06d35d9686.png)
 
-Each load cell has two strain guages inside which are resistors that change resistance as they are bent. When a load is applied to the cell, it stretches out the strain guages and changes the resistance, in turn fluxuating the voltage measured by the HX711 chip. The chip then aplifies that value and sends it to the arduino so that it can be processed for acurate weight determination. Placing a heavier item will cause the resistance to either increase or decrease, depending on the orientation of A+- cells. Resulting in an increased fluxuation of the voltage. 
+Each load cell has two strain guages inside which are resistors that change resistance as they are bent. When a load is applied to the cell, it stretches out the strain guages and changes the resistance, in turn fluxuating the voltage measured by the HX711 chip. The chip then amplifies that value and sends it to the arduino so that it can be processed for acurate weight determination. Placing a heavier item on the load will cause the resistance to either increase or decrease, depending on the orientation of A+- cells. Resulting in an increased fluxuation of the voltage. 
 
 ### Our design:
 ![image](https://user-images.githubusercontent.com/64754419/168374848-733a4356-6a02-41d3-bd1c-6717f62e2b8b.png)
