@@ -14,7 +14,7 @@ In the demo, we will use a bag of snake as measurement standards, and eat some s
 
 We will test if the code can do the same thing as we describe in Project Description.
 
-[![Watch the video](https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/3a69bc00a619c61485322c3e29e6b4b2346a9f3b.webp)](https://youtu.be/_FVJxnvnfEM)
+[![Watch the video](https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/0513_1(1).jpg)](https://youtu.be/_FVJxnvnfEM)
 
 (Lick the picture to show the demo)
 
