@@ -14,7 +14,7 @@ In the demo, we will use a Clif bar as measurement standards, and remove part of
 
 Using an electronic scale we can observe the acuracy of our weight scale.
 
-[![Watch the video](https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/2.jpg)](https://youtu.be/_FVJxnvnfEM)
+[![Watch the video](https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/2.jpg)](https://youtu.be/fbxGh_bse2U)
 
 
 (Lick the picture to show the demo)
