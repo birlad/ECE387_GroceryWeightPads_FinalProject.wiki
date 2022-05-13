@@ -5,6 +5,11 @@ Colin Sellers, Saad Halail, Qin Huai, Dhruv Birla
 
 # Demo 
 
+This is our experiment video for final project.
+
+We measure the weight of a product, and reflect data on the phone app.
+
+
 # Project Discription
  For our final group project, we have designed and built a prototype weight scale. The purpose of this project is to be able to weight food and notify users by using a bluetooth chip that is connected to the phone with Blexar app. Sending notification to the user if the amount of food has dropped to less than half. For example, if the milk has dropped to less than 50%, the user will be sent a notification warning them to get a new gallon of milk. 
 
