@@ -28,7 +28,9 @@ Sending notification to the user if the amount of food has dropped to less than 
 
 For example, if the milk has dropped to less than 50%, the user will be sent a notification warning them to get a new gallon of milk. 
 
-The app will have buttons to calibrate the weight pad, set the weight of the food item, and to check current weight. The program will then determine the weight of the item in grams and calculate percentage of depletion overtime.  
+The app will have buttons to calibrate the weight pad, set the weight of the food item, and to check current weight. 
+
+The program will then determine the weight of the item in grams and calculate percentage of depletion overtime.  
 
 # Reference
 
