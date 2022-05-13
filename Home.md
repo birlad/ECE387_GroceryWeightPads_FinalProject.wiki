@@ -11,7 +11,7 @@ We measure the weight of a product, and reflect data on the phone app.
 
 
 
-[![Watch the video]()](https://youtu.be/_FVJxnvnfEM)
+[![Watch the video]](https://youtu.be/_FVJxnvnfEM)
 
 (Lick the picture to show the demo)
 
