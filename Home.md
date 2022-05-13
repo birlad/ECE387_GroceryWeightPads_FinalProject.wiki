@@ -1,5 +1,5 @@
-Welcome to the ECE387_GroceryWeightPads_FinalProject wiki!
-
+### Welcome to the ECE387_GroceryWeightPads_FinalProject wiki!
+For this project, the team built a weight scale that can measure the weight of items and send information to a connected cellphone. The phone is able to calibrate the scale, read the value from the scale, set an item and determine how much of it is left. 
 # Group Members
 
 Colin Sellers, Saad Halail, Qin Huai, Dhruv Birla
