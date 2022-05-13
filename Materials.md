@@ -1,4 +1,5 @@
 # Main Materials
+
 The main material we used in the group project is HX711 weight sensor, arduino, Buletooth and 4-pc load cell.
 
 Other stuff: wires, tubes, cardboard, scale, suit weighted stuff, and 3D print.
@@ -14,6 +15,7 @@ Load cell sensor the weight.
 Others like wires used to connect materials, scale measures if we get the correct weight,  cardboard, 3D print, and tube hold the sensor.
 
 # HX711
+
 HX711 is a precision 24-bit analog-to-digital converter (ADC) designed for weight scales and industrial control applications to interface directly with a bridge sensor.
 
 On Amazon, we can buy 5 devices for 9.80 dollars.
@@ -21,6 +23,7 @@ On Amazon, we can buy 5 devices for 9.80 dollars.
 ![](https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/_s_e_sen-13-017-1.jpg)
 
 # 4 Load Cell
+
 A load cell is a force transducer. 
 
 It converts a force such as tension, compression, pressure, or torque into an electrical signal that can be measured and standardized.
@@ -30,6 +33,7 @@ On Amazon, 4-pc load cells always sell with a HX711 weight sensor with 7.99 doll
 ![](https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/41JbQfwMRbL._AC_.jpg)
 
 # Arduino Uno
+
 Arduino Uno is a low-cost, flexible, and easy-to-use programmable open-source microcontroller board that can be integrated into a variety of electronic projects.
 
 In Amazon, one arduino uno needs 23.97 dollars.
@@ -45,6 +49,7 @@ On Amazon, bluetooth is worth 10.99 dollars for each.
 ![](https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/51QxYbbXhSL._AC_SX679_.jpg)
 
 # Others
+
 **CardBoard**
 
 Main platform for holding stuff.
@@ -53,7 +58,7 @@ Main platform for holding stuff.
 
 **Wires**
 
-Connect bluetooth and HX 711 to arduino.
+Connect bluetooth and HX711 to arduino.
 
 Connect wires between load cells and HX711
 
@@ -69,7 +74,7 @@ Fix the stuff.
 
 This is the weight for our code to start measuring, so this can be anything below the test range.
 
-We use glue, and tape as measurement standards.
+We use a bag of snake as measurement standards.
 
 **Scale**
 
@@ -83,9 +88,7 @@ It could be any kind of scale, we just need to use this to determine if the data
 
 Fit 4 load cells, and make them easy to hold on the platform.
 
-
 We need to modify the graph of these holders, and then we can use a 3D printer to print this stuff.
-
 
 ![](https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/2065117_50kg-loadcell-bracket-versionf-by-patrick3345.jfif)
 ![](https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/3801417_fixed-50kg-loadcell-by-clausa.png)
