@@ -7,7 +7,7 @@ All materials were ordered from Amazon:
 - Resistors. 
 
 
-# Sort wires
+# Wiring
 
 ![](https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/3a69bc00a619c61485322c3e29e6b4b2346a9f3b.webp)
 ### Our design:
