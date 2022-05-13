@@ -76,7 +76,7 @@ This is the weight for our code to start measuring, so this can be anything belo
 
 We use a bag of snake as measurement standards.
 
-![](https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/0513_1.jpg)
+<img src="https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/0513_1.jpg" width="500" height="800">
 
 **Scale**
 
@@ -92,5 +92,4 @@ Fit 4 load cells, and make them easy to hold on the platform.
 
 We need to modify the graph of these holders, and then we can use a 3D printer to print this stuff.
 
-![](https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/2065117_50kg-loadcell-bracket-versionf-by-patrick3345.jfif)
-![](https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/3801417_fixed-50kg-loadcell-by-clausa.png)
+<img src="https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/3801417_fixed-50kg-loadcell-by-clausa.png" width="500" height="500">
