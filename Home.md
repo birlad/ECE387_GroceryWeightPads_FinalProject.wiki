@@ -10,7 +10,7 @@ This is our experiment video for final project.
 
 We measure the weight of a product, and reflect data on the phone app.
 
-In the demo, we will use a Clif bar as measurement standards, and eat part of it to see if the code can do the correct reflection.
+In the demo, we will use a Clif bar as measurement standards, and remove part of it to see if the scale can observe the change in weight.
 
 Using an electronic scale we can observe the acuracy of our weight scale.
 
