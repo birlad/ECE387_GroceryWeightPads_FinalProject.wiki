@@ -67,7 +67,7 @@ Fix the stuff.
 
 **Required weight stuff**
 
-This is the weight for our code to start measuring.
+This is the weight for our code to start measuring, so this can be anything below the test range.
 
 We use glue, and tape as measurement standards.
 
