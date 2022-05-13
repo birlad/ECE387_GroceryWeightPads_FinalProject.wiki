@@ -12,15 +12,17 @@ All materials were ordered from Amazon:
 ![](https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/3a69bc00a619c61485322c3e29e6b4b2346a9f3b.webp)
 
 
-The weight scale is construced with a load cell in each corner of the board. Each load cell has 3 wires. A black, white and red. The black and white wires are soldered together to connect each corner. The red wires are connected to the HX711 amplifier to send changes in resistance to the arduino to determine weight change. E+ and E- load cells are used for standard vcc and ground. The A- and A+ are for determining resistance in the circuit. The orientation of these cells are not important as long as the two E wires and the two A wires are diagonal from each other. If resulting numbers are in the negatives, simply switch the pins of A+ and A- to invert the results.
+The weight scale is construced with a load cell in each corner of the board. Each load cell has 3 wires. A black, white and red. The black and white wires are soldered together to connect each corner. The red wires are connected to the HX711 amplifier to send changes in resistance to the arduino to determine weight. E+ and E- load cells are used for standard vcc and ground. The A- and A+ are for determining resistance fluxuation in the circuit. The orientation of these cells are not important as long as the two E wires and A wires are diagonal from each other. If resulting numbers are in the negatives, simply switch the pins of A+ and A- to invert the results.
 
 *** 
 ![image](https://user-images.githubusercontent.com/64754419/168380549-b18ab087-5659-4f32-9a60-3a06d35d9686.png)
 
-Each load cell has two strain guages inside which are resistors that change resistance as they are bent. When a load is applied to the sensor it stretches out the strain guages and changes the resistance value which is measured by the HX711 chip. The chip then aplifies the resistance value sent to the arduino so that it can be processed and acurate weight can be determined. 
+Each load cell has two strain guages inside which are resistors that change resistance as they are bent. When a load is applied to the cell, it stretches out the strain guages and changes the resistance, in turn fluxuating the voltage measured by the HX711 chip. The chip then aplifies that value and sends it to the arduino so that it can be processed for acurate weight determination. Placing a heavier item will cause the resistance to either increase or decrease, depending on the orientation of A+- cells. Resulting in an increased fluxuation of the voltage. 
 
 ### Our design:
 ![image](https://user-images.githubusercontent.com/64754419/168374848-733a4356-6a02-41d3-bd1c-6717f62e2b8b.png)
+
+Getting the weight scale to acurately send measurements to the arduino became a large issue for us. As a team this was our first experience with soldering. Connecting the pin rows to the HX711 chip proved to be rather difficult. After our first attempt at saudering, our scale was not outputing any numbers to the serial monitor. We were stuck for a while troubleshooting our board checking each connection to ensure it was wired properly and that all pins were correctly assigned. Colin decided to try connecting each pin of the HX711 to an LED to ensure voltage was going through the chip. It was noticed from this test that the LED would only turn on when holding the two pin rows together on the HX711. This showed us that the soldering on the chip was not secure enough. One of the pin rows had a slight wiggle to them causing the signal to be lost when they were not held in place. Once the chip was re-soldered, the serial monitor started displaying numbers. 
 
 
 # Assemble equipment
