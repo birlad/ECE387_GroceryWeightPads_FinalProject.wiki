@@ -16,6 +16,7 @@ Article for HX711:
 http://robotresearchlab.com/2020/08/28/four-load-cell-with-hx711-programming/
 
 Load cell:
+https://circuitjournal.com/50kg-load-cells-with-HX711
 
 https://www.youtube.com/watch?v=LIuf2egMioA
 
