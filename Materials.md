@@ -1,16 +1,9 @@
+# Components
 The essential parts to this project are the 50kg load cells with an HX711 chip, HM-11 Bluetooth module and an Arduino Uno.
 
-Other stuff: Wires, Electrical Tape, Polycarbonate Sheet, Electronic Scale for comparison, suit weighted stuff, and 3D print.
+Other stuff: Wires, Electrical Tape, Polycarbonate Sheet, Electronic Scale for comparison, 3D printed load cell holders.
 
-Hx711 amplifies and digitally converts the Load cell output, and transports these datas to the arduino uno.
 
-Arduino Uno, which is used to compile and analyze our code and show us what the load cell and weight sensor measured during the lab.
-
-Bluetooth conducts datas from the arduino to the phone app.
-
-Load cell sensor the weight.
-
-Others like wires used to connect materials, scale measures if we get the correct weight,  cardboard, 3D print, and tube hold the sensor.
 
 # HX711
 
@@ -38,7 +31,7 @@ In Amazon, one arduino uno needs 23.97 dollars.
 
 ![](https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/51VUVsFQjYL.jpg)
 
-# Bluetooth
+# HM-11 Bluetooth
 
 The Bluetooth modules can transmit and receive the data wirelessly by using two devices.
 
