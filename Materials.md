@@ -20,7 +20,7 @@ HX711 is a precision 24-bit analog-to-digital converter (ADC) designed for weigh
 
 On Amazon, we can buy 5 devices for 9.80 dollars.
 
-![](https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/_s_e_sen-13-017-1.jpg)
+<img src="https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/_s_e_sen-13-017-1.jpg" width="700" height="700">
 
 # 4 Load Cell
 
@@ -46,7 +46,7 @@ The Bluetooth modules can transmit and receive the data wirelessly by using two 
 
 On Amazon, bluetooth is worth 10.99 dollars for each.
 
-![](https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/51QxYbbXhSL._AC_SX679_.jpg)
+<img src="https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/51QxYbbXhSL._AC_SX679_.jpg" width="450" height="450">
 
 # Others
 
@@ -54,7 +54,7 @@ On Amazon, bluetooth is worth 10.99 dollars for each.
 
 Main platform for holding stuff.
 
-![](https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/55VJ97_GC01.jfif)
+<img src="https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/55VJ97_GC01.jfif" width="700" height="700">
 
 **Wires**
 
@@ -62,7 +62,7 @@ Connect bluetooth and HX711 to arduino.
 
 Connect wires between load cells and HX711
 
-![](https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/71s8ePxdYaL._AC_SX679_.jpg)
+<img src="https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/71s8ePxdYaL._AC_SX679_.jpg" width="500" height="500">
 
 **Tape**
 
