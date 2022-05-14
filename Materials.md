@@ -41,11 +41,11 @@ On Amazon, bluetooth is worth 10.99 dollars for each.
 
 # Others
 
-**CardBoard**
+**Polycarbonate sheet**
 
 Main platform for holding stuff.
 
-<img src="https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/55VJ97_GC01.jfif" width="700" height="700">
+We were able to have an extra sheet from Isaac. 
 
 **Wires**
 
