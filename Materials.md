@@ -1,9 +1,16 @@
 # Components
-The essential parts to this project are the 50kg load cells with an HX711 chip, HM-11 Bluetooth module and an Arduino Uno.
+The essential parts to this project are:
+* HX711 chip with 4 x 50kg load cells
+* HM-10 Bluetooth module
+* Arduino Uno R3
+* Jumper Wires
 
-Other stuff: Wires, Electrical Tape, Polycarbonate Sheet, Electronic Scale for comparison, 3D printed load cell holders.
-
-
+Other items we used include:
+* Wires
+* Electrical Tape
+* Polycarbonate Sheet
+* Weight Scale (for comparison)
+* 3D printed load cell holders.
 
 # HX711
 
