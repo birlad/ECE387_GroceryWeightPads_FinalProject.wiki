@@ -71,7 +71,7 @@ These were used to fit 4 load cells, and make them easy to hold on the platform.
 ![3d](https://user-images.githubusercontent.com/69487256/168409079-40555062-b6a8-455d-b534-7a640db2be30.png)
 
 # Total Cost
-* Below is a table of the items we purchased a group for this project: 
+Below is a table of the items we purchased a group for this project: 
 
 ![cost](https://user-images.githubusercontent.com/69487256/168408983-5610e4c6-e546-49ac-b0c8-4be9607a9dcc.png)
 
