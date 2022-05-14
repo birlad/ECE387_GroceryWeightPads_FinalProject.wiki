@@ -56,7 +56,7 @@ To hold the wires and the load cells in place.
 
 ![](https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/61LRt0d5yAL._AC_SX466_.jpg)
 
-**Required weight stuff**
+**HX711 with Load Cells and Polycarbonate Sheet**
 
 This is the weight for our code to start measuring, so this can be anything below the test range. We used a bag of snacks as measurement standards.
 
