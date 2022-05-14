@@ -72,7 +72,7 @@ Test the weight of material and accuracy of chip measurement. It could be any ki
 
 These were used to fit 4 load cells, and make them easy to hold on the platform. We were granted access to the Makerspace in the Engineering Building, where we could 3D print for free.
 
-<img src="https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/3801417_fixed-50kg-loadcell-by-clausa.png" width="450" height="450">
+![3d](https://user-images.githubusercontent.com/69487256/168409079-40555062-b6a8-455d-b534-7a640db2be30.png)
 
 # Total Cost
 * Below is a table of the items we purchased a group for this project: 
