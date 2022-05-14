@@ -27,3 +27,4 @@ Getting numbers to finally display on the monitor was nice. The only problem was
 
 # Implementing HM-11 Bluetooth Module
 Once we finally got the load cell working, the next task was to implement the bluetooth module and send all the information that was currently displying to the serial monitor to the phone. ArduinoBlue is a very userfriendly library. The interface on the app lets you add buttons with ease, and methods in the library makes reading commands from the phone quick. The ArduinoBlue phone object connects to the bluetooth module and has helper methods for reading button presses and text inputs.
+(maybe picture or two)
