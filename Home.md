@@ -1,4 +1,4 @@
-### Welcome to Our Final Group Project Wiki!
+**ECE387 Group Project - Grocery Weight Pads**
 
 # Group Members
 Colin Sellers, Saad Halail, Qin Huai, Dhruv Birla
