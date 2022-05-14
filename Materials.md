@@ -16,13 +16,13 @@ Other items we used include:
 
 HX711 is a precision 24-bit analog-to-digital converter (ADC) designed for weight scales and industrial control applications to interface directly with a bridge sensor. The chip is usually included with the load cells.
 
-<img src="https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/_s_e_sen-13-017-1.jpg" width="700" height="700">
+![_s_e_sen-13-017-1](https://user-images.githubusercontent.com/69487256/168409179-fb514132-ecf1-4b94-abc3-cfb006525942.jpg)
 
 # 50-kg Load Cells
 
 A load cell is a force transducer. It converts a force such as tension, compression, torque or in this instance, pressure. Into an electrical signal that can be measured and standardized. On Amazon, 4-pc load cells comes with a HX711 weight sensor for $9.49.
 
-![](https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/41JbQfwMRbL._AC_.jpg)
+![41JbQfwMRbL _AC_](https://user-images.githubusercontent.com/69487256/168409188-e03b8fb6-9de8-436f-a014-35c593d1a3bb.jpg)
 
 # Arduino Uno R3
 
@@ -30,13 +30,13 @@ The Arduino Uno R3 is a low-cost, flexible, and easy-to-use programmable open-so
 
 On Amazon, one Arduino Uno R3 is currently $23.00.
 
-![](https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/51VUVsFQjYL.jpg)
+![51VUVsFQjYL](https://user-images.githubusercontent.com/69487256/168409196-3f634740-42dd-41ec-80d0-6366136a3c3c.jpg)
 
 # HM-10 Bluetooth Chip
 
 The Bluetooth modules can transmit and receive data wirelessly using two devices. On Amazon, the HM-10 bluetooth chip that we used for our project is currently priced at $10.99 each.
 
-<img src="https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/51QxYbbXhSL._AC_SX679_.jpg" width="450" height="450">
+![51QxYbbXhSL _AC_SX679_](https://user-images.githubusercontent.com/69487256/168409201-4dd18971-85d9-4a89-8e74-237665b0465f.jpg)
 
 # Other Items
 
@@ -48,25 +48,21 @@ This provided a steady, level platform to mount the load cells on.
 
 To connect the HM-10 and the HX711 to the Arduino, and connecting wires between the load cells and the HX711 chip.
 
-<img src="https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/71s8ePxdYaL._AC_SX679_.jpg" width="500" height="500">
-
 **Tape**
 
 To hold the wires and the load cells in place.
-
-![](https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/61LRt0d5yAL._AC_SX466_.jpg)
 
 **HX711 with Load Cells and Polycarbonate Sheet**
 
 This is the weight for our code to start measuring, so this can be anything below the test range. We used a bag of snacks as measurement standards.
 
-<img src="https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/0513_1.jpg" width="500" height="800">
+![0513_1](https://user-images.githubusercontent.com/69487256/168409221-58e88c28-879b-4467-8316-321708fc090a.jpg)
 
-**Scale**
+**Weight Scale**
 
 Test the weight of material and accuracy of chip measurement. It could be any kind of scale, we just need to use this to determine if the data reflected from our code is correct. We used an existing weight scale that one of our team members had.
 
-![](https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/61tHhQ9a6ML._AC_SX679_.jpg)
+![61tHhQ9a6ML _AC_SX679_](https://user-images.githubusercontent.com/69487256/168409229-b669f175-aafe-4c35-b29f-783dc240fb38.jpg)
 
 **3D Printed Materials**
 
