@@ -14,51 +14,39 @@ Other items we used include:
 
 # HX711
 
-HX711 is a precision 24-bit analog-to-digital converter (ADC) designed for weight scales and industrial control applications to interface directly with a bridge sensor.
-
-The chip is usally included with the load cells.
+HX711 is a precision 24-bit analog-to-digital converter (ADC) designed for weight scales and industrial control applications to interface directly with a bridge sensor. The chip is usually included with the load cells.
 
 <img src="https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/_s_e_sen-13-017-1.jpg" width="700" height="700">
 
 # 50-kg Load Cells
 
-A load cell is a force transducer. 
-
-It converts a force such as tension, compression, torque or in this instance, pressure. Into an electrical signal that can be measured and standardized.
-
-On Amazon, 4-pc load cells comes with a HX711 weight sensor for 7.99$.
+A load cell is a force transducer. It converts a force such as tension, compression, torque or in this instance, pressure. Into an electrical signal that can be measured and standardized. On Amazon, 4-pc load cells comes with a HX711 weight sensor for 7.99$.
 
 ![](https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/41JbQfwMRbL._AC_.jpg)
 
-# Arduino Uno
+# Arduino Uno R3
 
-Arduino Uno is a low-cost, flexible, and easy-to-use programmable open-source microcontroller board that can be integrated into a variety of electronic projects.
+The Arduino Uno R3 is a low-cost, flexible, and easy-to-use programmable open-source microcontroller board that can be integrated into a variety of electronic projects.
 
-In Amazon, one arduino uno needs 23.97 dollars.
+On Amazon, one Arduino Uno R3 is currently $23.00.
 
 ![](https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/51VUVsFQjYL.jpg)
 
-# HM-11 Bluetooth
+# HM-10 Bluetooth Chip
 
-The Bluetooth modules can transmit and receive the data wirelessly by using two devices.
-
-On Amazon, bluetooth is worth 10.99 dollars for each.
+The Bluetooth modules can transmit and receive data wirelessly using two devices. On Amazon, the HM-10 bluetooth chip that we used for our project is currently priced at $10.99 each.
 
 <img src="https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/51QxYbbXhSL._AC_SX679_.jpg" width="450" height="450">
 
-# Others
+# Other Items
 
 **Polycarbonate sheet**
 
-Main platform for holding stuff.
-
-We were able to have an extra sheet from Isaac. 
+This provided a steady, level platform to mount the load cells on. 
 
 **Wires**
 
-Connect bluetooth and HX711 to arduino.
-
-Connect wires between load cells and HX711
+To connect the HM-10 and the HX711 to the Arduino, and connecting wires between the load cells and the HX711 chip.
 
 <img src="https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/71s8ePxdYaL._AC_SX679_.jpg" width="500" height="500">
 
@@ -70,25 +58,19 @@ Fix the stuff.
 
 **Required weight stuff**
 
-This is the weight for our code to start measuring, so this can be anything below the test range.
-
-We use a bag of snake as measurement standards.
+This is the weight for our code to start measuring, so this can be anything below the test range. We used a bag of snacks as measurement standards.
 
 <img src="https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/0513_1.jpg" width="500" height="800">
 
 **Scale**
 
-Test the weight of material and accuration of chip measurement.
-
-It could be any kind of scale, we just need to use this to determine if the data reflected from our code is correct.
+Test the weight of material and accuracy of chip measurement. It could be any kind of scale, we just need to use this to determine if the data reflected from our code is correct. We used an existing weight scale that one of our team members had.
 
 ![](https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/61tHhQ9a6ML._AC_SX679_.jpg)
 
-**3D print**
+**3D Printed Materials**
 
-Fit 4 load cells, and make them easy to hold on the platform.
-
-We need to modify the graph of these holders, and then we can use a 3D printer to print this stuff.
+These were used to fit 4 load cells, and make them easy to hold on the platform. We were granted access to the Makerspace in the Engineering Building, where we could 3D print for free.
 
 <img src="https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/3801417_fixed-50kg-loadcell-by-clausa.png" width="450" height="450">
 
