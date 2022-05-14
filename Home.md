@@ -3,8 +3,7 @@
 # Group Members
 Colin Sellers, Saad Halail, Qin Huai, Dhruv Birla
 
-***
-## Brief Introduction
+# Brief Introduction
 For this project, the team built a prototype weight scale that can measure the weight of items and send information to a smartphone via bluetooth. The phone is able to calibrate the scale, read the value from the scale, set an item and determine the percentage left. More information can be found in [[Proposal]].
 
 # Demo 
