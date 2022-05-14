@@ -17,14 +17,3 @@ Each load cell has two strain guages inside which are resistors that change resi
 Getting the weight scale to send measurements to the arduino became a large issue for us at the start of the project. As a team this was our first experience with soldering, connecting the pin rows to the HX711 chip proved to be rather difficult for us. After our first attempt at soldering, our scale was not outputing any numbers to the serial monitor. We were stuck for a while troubleshooting our board checking each connection to ensure it was wired properly and that all pins were correctly assigned. Colin decided to try connecting each pin of the HX711 to an LED to ensure voltage was going through the chip. It was noticed from this test that the LED would only turn on when holding the two pin rows together on the HX711. This told us that the soldering on the chip was not secure enough. One of the pin rows had a slight wiggle to them causing the signal to be lost when they were not held in place. We went to Brad for soldering advice and he was able to help us clean up our previous attempt. Once the chip was re-soldered, the serial monitor started displaying numbers. 
 
 Getting numbers to finally display on the monitor was nice. The only problem was now the numbers on the serial monitor were jumping all over the place and not recognizing any weight put on the board.
-
-
-# Assemble equipment
-
-# Test 1
-
-# Fix Error
-
-# Test 2
-
-# Conclusion
