@@ -9,6 +9,4 @@ For this project, the team built a prototype weight scale that can measure the w
 
 # Demo 
 
-In this demo, we used a Clif bar as a reference and removed part of it to see if the scale can observe the change. The video demo is linked here:
-
-[![Watch the video](https://github.com/birlad/ECE387_GroceryWeightPads_FinalProject/blob/main/2.jpg)](https://youtu.be/fbxGh_bse2U)
+In this demo, we used a Clif bar as a reference and removed part of it to see if the scale can observe the change. The video demo is linked here: [https://youtu.be/HwvAlXe_sBA](https://youtu.be/HwvAlXe_sBA)
